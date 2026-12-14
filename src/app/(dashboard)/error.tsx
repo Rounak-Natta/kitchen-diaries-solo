@@ -1,0 +1,2 @@
+"use client";
+export default function WorkspaceError({reset}: {error:Error & {digest?:string}; reset:()=>void}) { return <section role="alert" className="rounded-2xl border bg-card p-8"><h2 className="text-xl font-semibold">Unable to load this page</h2><p className="mt-2 text-sm text-muted-foreground">Check your internet connection and try again.</p><button onClick={reset} className="mt-5 rounded-lg bg-primary px-4 py-2 text-primary-foreground">Try again</button></section>; }
