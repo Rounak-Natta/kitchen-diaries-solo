@@ -73,7 +73,7 @@ export default async function RestaurantSettingsPage() {
             Back to Users
           </Link>
 
-          <h1 className="mt-4 text-3xl font-bold tracking-tight">
+          <h1 className="mt-4 text-2xl font-semibold tracking-tight sm:text-[28px]">
             Restaurant Settings
           </h1>
 

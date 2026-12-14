@@ -86,7 +86,7 @@ export default async function UsersPage() {
                 <div className="mx-auto max-w-7xl space-y-6">
         <header className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
           <div>
-            <h1 className="text-3xl font-bold tracking-tight">
+            <h1 className="text-2xl font-semibold tracking-tight sm:text-[28px]">
               Users
             </h1>
 

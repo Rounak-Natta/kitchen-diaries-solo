@@ -9,9 +9,9 @@ import { cn } from "@/lib/utils";
 const buttonVariants = cva(
   [
     "inline-flex items-center justify-center",
-    "transition-all duration-200",
+    "transition-colors duration-150",
     "font-medium",
-    "outline-none",
+    "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
     "disabled:pointer-events-none disabled:opacity-50",
     "whitespace-nowrap",
   ],
@@ -19,28 +19,28 @@ const buttonVariants = cva(
     variants: {
       variant: {
         primary:
-          "bg-primary text-white hover:opacity-90",
+          "bg-primary text-primary-foreground hover:bg-primary/90",
 
         secondary:
-          "border border-border bg-white hover:bg-muted text-foreground",
+          "border border-border bg-card hover:bg-muted text-foreground",
 
         ghost:
           "hover:bg-muted text-muted-foreground hover:text-foreground",
 
         destructive:
-          "bg-red-500 text-white hover:bg-red-600",
+          "bg-destructive text-white hover:bg-red-700",
       },
 
       size: {
         sm: "h-8 px-3 text-xs rounded-lg gap-1.5",
 
         default:
-          "h-10 px-4 text-sm rounded-xl gap-2",
+          "h-10 px-4 text-sm rounded-md gap-2",
 
-        lg: "h-11 px-5 text-sm rounded-xl gap-2",
+        lg: "h-11 px-5 text-sm rounded-md gap-2",
 
         icon:
-          "size-9 rounded-xl",
+          "size-9 rounded-md",
       },
     },
 

@@ -66,7 +66,7 @@ export function MenuItemCard({
       <button
         type="button"
         onClick={handleAdd}
-        className="group flex min-h-24 flex-col items-start justify-between gap-3 rounded-xl border bg-card p-3 text-left shadow-sm transition hover:border-primary/40 hover:shadow-md"
+        className="group flex min-h-24 flex-col items-start justify-between gap-3 rounded-lg border bg-card p-3.5 text-left transition-colors hover:border-primary hover:bg-primary/5"
       >
         <div className="flex w-full items-start justify-between gap-2">
           <span className="line-clamp-2 text-sm font-semibold">
@@ -76,7 +76,7 @@ export function MenuItemCard({
           <Plus className="h-4 w-4 shrink-0 text-muted-foreground transition group-hover:text-primary" />
         </div>
 
-        <span className="text-sm font-bold text-primary">
+        <span className="text-base font-semibold tabular-nums text-primary">
           ₹{item.price.toFixed(2)}
         </span>
       </button>

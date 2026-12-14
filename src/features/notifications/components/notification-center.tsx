@@ -84,7 +84,7 @@ export function NotificationCenter() {
         onClick={() => {
           setOpen((value) => !value);
         }}
-        className="relative flex size-11 items-center justify-center rounded-2xl border border-border bg-card transition-colors hover:bg-muted"
+        className="relative flex size-9 items-center justify-center rounded-lg border border-border bg-card transition-colors hover:bg-muted"
       >
         <Bell size={18} />
         {unreadCount > 0 && (
@@ -95,7 +95,7 @@ export function NotificationCenter() {
       </button>
 
       {open && (
-        <div className="absolute right-0 top-14 z-50 w-[380px] max-w-[calc(100vw-2rem)] overflow-hidden rounded-2xl border border-border bg-card shadow-2xl">
+        <div className="absolute right-0 top-12 z-50 w-[380px] max-w-[calc(100vw-2rem)] overflow-hidden rounded-xl border border-border bg-card shadow-2xl">
           <div className="flex items-center justify-between border-b border-border px-4 py-3">
             <div>
               <h2 className="text-sm font-semibold">Notifications</h2>

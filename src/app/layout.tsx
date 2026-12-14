@@ -10,8 +10,8 @@ import { PwaRegister } from "@/components/pwa-register";
 
 export const metadata: Metadata = {
   title: {
-    default: "KD POS",
-    template: "%s | KD POS",
+    default: "Kitchen Diaries",
+    template: "%s | Kitchen Diaries",
   },
 
   description:
@@ -28,7 +28,6 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      data-scroll-behavior="smooth"
       suppressHydrationWarning
     >
       <body className="min-h-screen bg-background font-sans text-foreground antialiased">

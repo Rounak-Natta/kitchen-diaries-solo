@@ -71,9 +71,9 @@ export const MenuRow = memo(({ menu, categories, variations, addons }: Props) =>
         onCancel={() => setDeleteTarget(null)}
       />
 
-      <div className="grid min-w-[1150px] grid-cols-[2fr_120px_120px_120px_100px_130px] items-center px-6 py-4 transition hover:bg-muted/30">
+      <div className="grid min-w-[820px] grid-cols-[minmax(180px,2fr)_90px_110px_100px_80px_100px] items-center px-4 py-3 transition hover:bg-muted/30">
         <div className="flex items-center gap-3">
-          <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-primary/10 text-sm font-semibold text-primary">
+          <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-primary/10 text-sm font-semibold text-primary">
             {menu.name?.charAt(0)?.toUpperCase()}
           </div>
           <div className="min-w-0">
@@ -86,10 +86,10 @@ export const MenuRow = memo(({ menu, categories, variations, addons }: Props) =>
         <div className="flex items-center gap-1 text-sm text-muted-foreground">{spiceIcon}{menu.spiceLevel !== "NONE" ? menu.spiceLevel : "-"}</div>
         <div className="flex items-center gap-1 text-sm text-muted-foreground"><Clock3 className="h-3.5 w-3.5" />{menu.preparationTime || 0}m</div>
         <div className="flex items-center gap-2">
-          <button onClick={handleEdit} className="flex h-10 w-10 items-center justify-center rounded-2xl border border-border bg-background transition hover:bg-muted" title="Edit">
+          <button onClick={handleEdit} className="flex h-8 w-8 items-center justify-center rounded-md border border-border bg-background transition hover:bg-muted" title="Edit">
             <Pencil size={16} />
           </button>
-          <button onClick={() => setDeleteTarget(menu)} className="flex h-10 w-10 items-center justify-center rounded-2xl border border-border bg-background transition hover:bg-red-50" title="Delete">
+          <button onClick={() => setDeleteTarget(menu)} className="flex h-8 w-8 items-center justify-center rounded-md border border-border bg-background transition hover:bg-red-50" title="Delete">
             <Trash2 size={16} className="text-red-500" />
           </button>
         </div>

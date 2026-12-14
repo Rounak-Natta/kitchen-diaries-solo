@@ -94,8 +94,9 @@ export function MenuGrid({
                 event.target.value,
               )
             }
+            aria-label="Search menu items"
             placeholder="Search menu..."
-            className="h-10 w-full rounded-full border bg-background pl-9 pr-4 text-sm outline-none transition focus:border-primary"
+            className="h-10 w-full rounded-md border bg-background pl-9 pr-4 text-sm outline-none transition focus:border-primary"
           />
         </div>
       </div>

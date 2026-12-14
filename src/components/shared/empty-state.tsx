@@ -14,10 +14,10 @@ function EmptyState({
   action,
 }: Props) {
   return (
-    <div className="flex flex-col items-center justify-center py-16 text-center">
-      <div className="mb-5 flex size-16 items-center justify-center rounded-3xl bg-muted">
+    <div className="flex flex-col items-center justify-center px-4 py-12 text-center">
+      <div className="mb-5 flex size-12 items-center justify-center rounded-lg bg-muted">
         <Inbox
-          size={28}
+          size={22}
           className="text-muted-foreground"
         />
       </div>
@@ -26,7 +26,7 @@ function EmptyState({
         {title}
       </h3>
 
-      <p className="text-muted mt-2 max-w-sm">
+      <p className="text-muted-foreground text-sm mt-2 max-w-sm">
         {description}
       </p>
 

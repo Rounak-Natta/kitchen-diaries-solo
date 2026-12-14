@@ -23,7 +23,7 @@ function TableSearch({
     <div className="relative">
       <Search
         size={16}
-        className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground"
+        className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground"
       />
 
       <Input
@@ -34,7 +34,8 @@ function TableSearch({
           )
         }
         placeholder={placeholder}
-        className="w-full pl-11 lg:w-[260px]"
+        aria-label={placeholder}
+        className="w-full pl-9 lg:w-[260px]"
       />
     </div>
   );

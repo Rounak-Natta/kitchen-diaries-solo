@@ -203,7 +203,7 @@ export default async function AuditLogsPage({
     <main className="min-h-screen bg-muted/20 p-4 md:p-6">
       <div className="mx-auto max-w-7xl space-y-6">
         <header>
-          <h1 className="text-3xl font-bold tracking-tight">
+          <h1 className="text-2xl font-semibold tracking-tight sm:text-[28px]">
             Audit Logs
           </h1>
 

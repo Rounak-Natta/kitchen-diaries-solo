@@ -15,7 +15,7 @@ function TableShell({
       className={cn(
         [
           "overflow-hidden",
-          "rounded-2xl",
+          "rounded-xl",
           "border border-border",
           "bg-card",
         ],

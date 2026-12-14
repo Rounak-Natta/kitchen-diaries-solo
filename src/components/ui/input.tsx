@@ -13,18 +13,17 @@ function Input({
     <input
       className={cn(
         [
-          "flex h-11 w-full rounded-2xl",
-          "border border-slate-200",
-          "bg-white",
-          "px-4",
-          "text-sm font-medium",
-          "text-slate-800",
-          "shadow-[0_1px_2px_rgba(15,23,42,0.03)]",
+          "flex h-10 w-full rounded-md",
+          "border border-input",
+          "bg-card",
+          "px-3",
+          "text-sm",
+          "text-foreground",
           "outline-none",
-          "transition-all duration-200",
-          "placeholder:text-slate-400",
+          "transition-colors duration-150",
+          "placeholder:text-muted-foreground",
           "focus:border-primary",
-          "focus:ring-4",
+          "focus:ring-2",
           "focus:ring-primary/10",
         ],
         className

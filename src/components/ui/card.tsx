@@ -10,7 +10,7 @@ function Card({
   return (
     <div
       className={cn(
-        "rounded-[calc(var(--radius)+6px)] border border-border bg-card shadow-sm",
+        "rounded-xl border border-border bg-card",
         className
       )}
       {...props}
@@ -25,7 +25,7 @@ function CardContent({
   return (
     <div
       className={cn(
-        "p-5 md:p-6",
+        "p-4 md:p-5",
         className
       )}
       {...props}

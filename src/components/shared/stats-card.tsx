@@ -38,7 +38,7 @@ function StatsCard({
               {title}
             </p>
 
-            <h3 className="mt-2 text-3xl font-semibold tracking-tight">
+            <h3 className="mt-2 text-[26px] font-semibold tracking-tight tabular-nums">
               {value}
             </h3>
 
@@ -50,7 +50,7 @@ function StatsCard({
           </div>
 
           {icon && (
-            <div className="flex size-12 items-center justify-center rounded-2xl bg-primary/10 text-primary">
+            <div className="flex size-9 items-center justify-center rounded-lg bg-primary/10 text-primary">
               {icon}
             </div>
           )}

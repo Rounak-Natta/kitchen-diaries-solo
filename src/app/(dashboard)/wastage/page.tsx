@@ -78,7 +78,7 @@ export default async function WastagePage() {
       <div className="mx-auto max-w-7xl">
         <div className="mb-6 flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
           <div>
-            <h1 className="text-3xl font-bold tracking-tight">
+            <h1 className="text-2xl font-semibold tracking-tight sm:text-[28px]">
               Wastage
             </h1>
 

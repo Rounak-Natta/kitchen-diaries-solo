@@ -41,7 +41,7 @@ function DialogOverlay({
       className={cn(
         [
           "fixed inset-0 z-50",
-          "bg-black/20 backdrop-blur-sm",
+          "bg-black/40",
           "data-[state=open]:animate-in",
           "data-[state=closed]:animate-out",
           "data-[state=closed]:fade-out-0",
@@ -67,9 +67,9 @@ function DialogContent({
         className={cn(
           [
             "fixed left-1/2 top-1/2 z-50",
-            "w-full max-w-lg",
+            "w-[calc(100%_-_2rem)] max-w-lg max-h-[calc(100dvh_-_2rem)] overflow-y-auto",
             "-translate-x-1/2 -translate-y-1/2",
-            "rounded-[calc(var(--radius)+8px)]",
+            "rounded-xl",
             "border border-border",
             "bg-card",
             "p-6",
@@ -90,7 +90,7 @@ function DialogContent({
         {children}
 
         <DialogPrimitive.Close
-          className="absolute right-4 top-4 rounded-xl p-2 transition-colors hover:bg-muted"
+          className="absolute right-4 top-4 rounded-md p-2 transition-colors hover:bg-muted"
         >
           <X size={18} />
 

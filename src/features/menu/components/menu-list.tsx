@@ -95,13 +95,10 @@ export function MenuList() {
 
       <section className="surface overflow-hidden rounded-2xl shadow-sm">
         {/* Header */}
-        <div className="relative bg-gradient-to-r from-primary/5 via-background to-background border-b border-border/50 px-6 py-6">
+        <div className="border-b border-border bg-card px-4 py-5 sm:px-5">
           <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
             <div>
-              <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-primary/15 px-3 py-1 text-xs font-medium text-primary shadow-sm">
-                <LayoutGrid size={14} /> Menu
-              </div>
-              <h1 className="text-2xl font-semibold tracking-tight lg:text-3xl">Menu Management</h1>
+              <h1 className="text-2xl font-semibold tracking-tight">Menu management</h1>
               <p className="mt-1.5 text-sm text-muted-foreground">
                 Manage your restaurant's food and beverage items.
               </p>
@@ -124,13 +121,14 @@ export function MenuList() {
                 <input
                   value={search}
                   onChange={(e) => setSearch(e.target.value)}
+                  aria-label="Search menu"
                   placeholder="Search menu..."
-                  className="h-11 w-full rounded-xl border border-input bg-background pl-11 pr-4 text-sm shadow-sm focus:border-primary focus:outline-none lg:w-72"
+                  className="h-11 w-full rounded-md border border-input bg-background pl-11 pr-4 text-sm shadow-sm focus:border-primary focus:outline-none lg:w-72"
                 />
               </div>
               <button
                 onClick={() => setOpenCreate(true)}
-                className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-primary px-5 text-sm font-medium text-white shadow-sm transition hover:bg-primary/90 active:scale-[0.98]"
+                className="inline-flex h-11 items-center justify-center gap-2 rounded-md bg-primary px-4 text-sm font-medium text-white shadow-sm transition hover:bg-primary/90 active:scale-[0.98]"
               >
                 <Plus size={17} /> Add Item
               </button>
@@ -140,11 +138,8 @@ export function MenuList() {
 
         {/* Table */}
         <div className="overflow-x-auto">
-          <div className="grid min-w-[1150px] grid-cols-[2fr_120px_120px_120px_100px_130px] border-b border-border/60 bg-muted/20 px-6 py-3 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-            <div className="flex items-center gap-2">
-              <span className="inline-block h-4 w-4 rounded-full bg-primary/20" />
-              Name
-            </div>
+          <div className="grid min-w-[820px] grid-cols-[minmax(180px,2fr)_90px_110px_100px_80px_100px] border-b border-border/60 bg-muted/20 px-4 py-3 text-[11px] font-semibold tracking-wide text-muted-foreground">
+            <div>Name</div>
             <div>Price</div>
             <div>Diet</div>
             <div>Spice</div>
